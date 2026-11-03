@@ -2,11 +2,19 @@
 Contributors: Anlino
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
 Requires at least: 6.5
-Requires PHP: 7.0
-Tested up to: 6.6
+Requires PHP: 7.4
+Tested up to: 7.1
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+A profile theme with a unique design and eye-grabbing marquee effect.
+
+
+== Description ==
+
+Vermeer is a profile theme with a unique design and eye-grabbing marquee effect. Add a photograph, a short bio and your links, and your profile page is ready to go. It has 13 different built-in theme styles, and fonts and colors are easy to modify in the WordPress Site Editor. Demo: https://vermeer.andersnoren.se
+
 
 == Installation ==
 
@@ -14,9 +22,19 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 2. Upload the theme.
 3. Activate the theme.
 
+
+== Frequently Asked Questions ==
+
+= Where can I get support? =
+Post your question in the Vermeer support forum on WordPress.org: https://wordpress.org/support/theme/vermeer/
+
+= Where can I request a feature or report a bug? =
+Open an issue in the Vermeer GitHub repository: https://github.com/andersnoren/vermeer
+
+
 == Copyright ==
 
-Vermeer WordPress Theme, (C) 2024 Anders Norén.
+Vermeer WordPress Theme, (C) 2024-2026 Anders Norén.
 Vermeer is distributed under the terms of the GNU GPL.
 
 This program is free software: you can redistribute it and/or modify
@@ -49,7 +67,7 @@ Author: John Peter Russell (1858–1930)
 License: Public domain
 Source: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_s0273V1962_-_Van_Gogh_Museum.jpg
 
-=== Image in screenshot.jpg ===
+Image in screenshot.jpg:
 
 Name: Vincent van Gogh, 1886
 Author: John Peter Russell (1858–1930)
@@ -57,6 +75,12 @@ License: Public domain
 Source: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_s0273V1962_-_Van_Gogh_Museum.jpg
 
 == Changelog ==
+
+Version 1.0.6 (2026-11-03)
+-------------------------
+- Tested with WordPress 7.1.
+- Updated Requires PHP in readme.txt to 7.4, to match style.css.
+- Added Description, FAQ and Upgrade Notice sections to the readme.
 
 Version 1.0.5 (2024-09-28)
 -------------------------
@@ -90,3 +114,9 @@ Version 1.0.1 (2024-04-13)
 
 Version 1.0.0 (2024-04-12)
 -------------------------
+
+
+== Upgrade Notice ==
+
+= 1.0.6 =
+Tested with WordPress 7.1.
