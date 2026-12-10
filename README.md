@@ -1,5 +1,14 @@
 # Vermeer
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/vermeer?label=WordPress.org)](https://wordpress.org/themes/vermeer/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/vermeer)](https://wordpress.org/themes/vermeer/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/vermeer)](https://wordpress.org/support/theme/vermeer/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 6.5+](https://img.shields.io/badge/WordPress-6.5%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-vermeer.andersnoren.se-1f1f1f)](https://vermeer.andersnoren.se/)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=vermeer)
+
 Vermeer is a profile theme with a unique design and eye-grabbing marquee effect. Add a photograph, a short bio and your links, and your profile page is ready to go. It has 13 different built-in theme styles, and fonts and colors are easy to modify in the WordPress Site Editor.
 
 ![Vermeer](https://github.com/andersnoren/vermeer/blob/main/screenshot.jpg)
@@ -7,7 +16,7 @@ Vermeer is a profile theme with a unique design and eye-grabbing marquee effect.
 You can download the latest stable release of Vermeer [from WordPress.org](https://wordpress.org/themes/vermeer/).
 
 ## Installing Vermeer
-1. Download the latest stable version of Vermeer through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Vermeer”. You can also download it from [WordPress.org](https://wordpress.org/themes/vermeer/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
